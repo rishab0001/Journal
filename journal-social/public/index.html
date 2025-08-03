@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JournalSocial - Share Your Dreams & Stories</title>
+    <link rel="stylesheet" href="../src/css/styles.css">
+    <link rel="stylesheet" href="../src/css/darkmode.css" id="theme-style" disabled>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script defer src="../src/js/main.js"></script>
+</head>
+<body>
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="nav-left">
+                <div class="logo">
+                    <h1>📔 Social Journal</h1>
+                </div>
+            </div>
+            <div class="nav-center">
+                <input type="text" class="search-bar" placeholder="Search journals, people, or ideas..." id="main-search">
+                <button class="search-btn">🔍</button>
+            </div>
+            <div class="nav-right">
+                <button id="toggle-theme" class="theme-toggle">🌙</button>
+                <div class="nav-icons">
+                    <a href="home.html" class="nav-link active">🏠 Home</a>
+                    <a href="search.html" class="nav-link">🔍 Explore</a>
+                    <a href="ideas.html" class="nav-link">💡 Ideas</a>
+                    <a href="notifications.html" class="nav-link">🔔 <span class="badge">3</span></a>
+                    <a href="inbox.html" class="nav-link">📬 Inbox</a>
+                </div>
+                <div class="profile-menu">
+                    <img src="profile.jpg" alt="Profile" class="profile-avatar" onclick="toggleProfileMenu()">
+                    <div class="profile-dropdown" id="profile-dropdown">
+                        <a href="profile.html">👤 My Profile</a>
+                        <a href="#" onclick="logout()">🚪 Logout</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <section class="hero-section">
+            <div class="hero-content">
+                <h2>Welcome to Your Digital Journal</h2>
+                <p>Share your dreams, stories, and daily thoughts with a creative community</p>
+            </div>
+        </section>
+
+        <div class="content-grid">
+            <section class="feed-section">
+                <div class="suggestions-card">
+                    <h3>✨ Suggested For You</h3>
+                    <div class="suggestion-list" id="suggested-journals">
+                        <div class="suggestion-item loading">Loading suggestions...</div>
+                    </div>
+                </div>
+
+                <div class="feed-card">
+                    <h3>📖 Recent Journals</h3>
+                    <div class="journal-feed" id="journal-feed">
+                        <div class="feed-item loading">Loading feed...</div>
+                    </div>
+                </div>
+            </section>
+
+            <aside class="sidebar">
+                <div class="daily-inspiration">
+                    <h3>🌟 Daily Inspiration</h3>
+                    <div class="inspiration-content">
+                        <p id="daily-idea">Get your daily journaling inspiration...</p>
+                        <button class="ai-btn" onclick="generateAIIdea()">✨ Get New Idea</button>
+                    </div>
+                </div>
+
+                <div class="create-journal">
+                    <h3>✍️ Share Your Story</h3>
+                    <textarea id="journal-input" placeholder="What's on your mind today? Share your dreams, thoughts, or daily experiences..."></textarea>
+                    <div class="journal-actions">
+                        <button class="post-btn" onclick="postJournal()">📝 Post Journal</button>
+                        <button class="ai-help-btn" onclick="getAIHelp()">🤖 AI Help</button>
+                    </div>
+                </div>
+
+                <div class="trending-topics">
+                    <h3>🔥 Trending Topics</h3>
+                    <div class="topic-tags">
+                        <span class="tag">#LucidDreaming</span>
+                        <span class="tag">#DreamJournal</span>
+                        <span class="tag">#Mindfulness</span>
+                        <span class="tag">#Creativity</span>
+                        <span class="tag">#SelfReflection</span>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 JournalSocial. Connect through stories.</p>
+    </footer>
+</body>
+</html>

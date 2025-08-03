@@ -1,0 +1,4 @@
+
+This is a placeholder for default_avatar.png.
+The actual avatar images will be served by the backend server.
+In production, replace this with actual avatar images.

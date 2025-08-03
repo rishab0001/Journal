@@ -1,0 +1,301 @@
+/* darkmode.css - Dark Theme for JournalSocial */
+
+/* Dark Theme Variables */
+body[data-theme="dark"] {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+    color: #e2e8f0;
+}
+
+/* Header Dark Mode */
+body[data-theme="dark"] .main-header {
+    background: rgba(26, 32, 44, 0.95);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+body[data-theme="dark"] .search-bar {
+    background: rgba(45, 55, 72, 0.8);
+    color: #e2e8f0;
+    border-color: rgba(102, 126, 234, 0.3);
+}
+
+body[data-theme="dark"] .search-bar:focus {
+    background: rgba(45, 55, 72, 1);
+    border-color: #667eea;
+}
+
+body[data-theme="dark"] .nav-link {
+    color: #cbd5e0;
+}
+
+body[data-theme="dark"] .nav-link:hover, 
+body[data-theme="dark"] .nav-link.active {
+    color: #667eea;
+    background: rgba(102, 126, 234, 0.2);
+}
+
+/* Cards Dark Mode */
+body[data-theme="dark"] .suggestions-card, 
+body[data-theme="dark"] .feed-card, 
+body[data-theme="dark"] .daily-inspiration, 
+body[data-theme="dark"] .create-journal, 
+body[data-theme="dark"] .trending-topics,
+body[data-theme="dark"] .idea-card {
+    background: rgba(45, 55, 72, 0.95);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #e2e8f0;
+}
+
+body[data-theme="dark"] .suggestions-card h3, 
+body[data-theme="dark"] .feed-card h3, 
+body[data-theme="dark"] .daily-inspiration h3, 
+body[data-theme="dark"] .create-journal h3, 
+body[data-theme="dark"] .trending-topics h3 {
+    color: #f7fafc;
+}
+
+/* Form Elements Dark Mode */
+body[data-theme="dark"] textarea, 
+body[data-theme="dark"] input[type="text"], 
+body[data-theme="dark"] input[type="email"], 
+body[data-theme="dark"] input[type="password"] {
+    background: rgba(26, 32, 44, 0.8);
+    border-color: rgba(102, 126, 234, 0.3);
+    color: #e2e8f0;
+}
+
+body[data-theme="dark"] textarea:focus, 
+body[data-theme="dark"] input:focus {
+    background: rgba(26, 32, 44, 1);
+    border-color: #667eea;
+}
+
+/* Suggestion Items Dark Mode */
+body[data-theme="dark"] .suggestion-item, 
+body[data-theme="dark"] .feed-item {
+    background: rgba(102, 126, 234, 0.15);
+    border-left-color: #667eea;
+}
+
+body[data-theme="dark"] .suggestion-item:hover, 
+body[data-theme="dark"] .feed-item:hover {
+    background: rgba(102, 126, 234, 0.25);
+}
+
+/* Profile Dark Mode */
+body[data-theme="dark"] .profile-details h2 {
+    color: #f7fafc;
+}
+
+body[data-theme="dark"] .profile-details p {
+    color: rgba(226, 232, 240, 0.9);
+}
+
+body[data-theme="dark"] .stat-number {
+    color: #f7fafc;
+}
+
+body[data-theme="dark"] .stat-label {
+    color: rgba(226, 232, 240, 0.8);
+}
+
+/* Tabs Dark Mode */
+body[data-theme="dark"] .profile-tabs {
+    background: rgba(45, 55, 72, 0.95);
+}
+
+body[data-theme="dark"] .tab-btn {
+    color: #cbd5e0;
+}
+
+/* Trending Items Dark Mode */
+body[data-theme="dark"] .trending-item {
+    background: rgba(102, 126, 234, 0.15);
+}
+
+body[data-theme="dark"] .trending-item:hover {
+    background: rgba(102, 126, 234, 0.25);
+}
+
+body[data-theme="dark"] .trending-info h4 {
+    color: #f7fafc;
+}
+
+body[data-theme="dark"] .trending-info p {
+    color: #a0aec0;
+}
+
+/* Filter Buttons Dark Mode */
+body[data-theme="dark"] .filter-btn {
+    background: rgba(45, 55, 72, 0.9);
+    color: #cbd5e0;
+    border-color: rgba(102, 126, 234, 0.3);
+}
+
+/* Tags Dark Mode */
+body[data-theme="dark"] .tag {
+    background: rgba(102, 126, 234, 0.2);
+    color: #81a9ff;
+}
+
+body[data-theme="dark"] .tag:hover {
+    background: rgba(102, 126, 234, 0.3);
+}
+
+/* Category Buttons Dark Mode */
+body[data-theme="dark"] .category-btn {
+    background: rgba(102, 126, 234, 0.2);
+    color: #81a9ff;
+}
+
+body[data-theme="dark"] .category-btn:hover {
+    background: #667eea;
+    color: white;
+}
+
+/* Challenge Card Dark Mode */
+body[data-theme="dark"] .challenge-card {
+    background: linear-gradient(135deg, #2d3748, #4a5568);
+}
+
+/* Quote Card Dark Mode */
+body[data-theme="dark"] .quote-card {
+    background: rgba(45, 55, 72, 0.95);
+}
+
+body[data-theme="dark"] .quote-card blockquote {
+    color: #f7fafc;
+}
+
+body[data-theme="dark"] .quote-card cite {
+    color: #a0aec0;
+}
+
+/* Modal Dark Mode */
+body[data-theme="dark"] .modal-content {
+    background: rgba(45, 55, 72, 0.98);
+    color: #e2e8f0;
+}
+
+body[data-theme="dark"] .close {
+    color: #a0aec0;
+}
+
+/* Inbox Dark Mode */
+body[data-theme="dark"] .conversations-sidebar,
+body[data-theme="dark"] .message-area {
+    background: rgba(45, 55, 72, 0.95);
+}
+
+body[data-theme="dark"] .conversation-item:hover, 
+body[data-theme="dark"] .conversation-item.active {
+    background: rgba(102, 126, 234, 0.2);
+}
+
+body[data-theme="dark"] .conversation-info h4 {
+    color: #f7fafc;
+}
+
+body[data-theme="dark"] .conversation-info p {
+    color: #a0aec0;
+}
+
+body[data-theme="dark"] .message-content {
+    background: rgba(102, 126, 234, 0.2);
+    color: #e2e8f0;
+}
+
+body[data-theme="dark"] .message-input-area input {
+    background: rgba(26, 32, 44, 0.8);
+    color: #e2e8f0;
+}
+
+/* Notifications Dark Mode */
+body[data-theme="dark"] .notifications-list {
+    background: rgba(45, 55, 72, 0.95);
+}
+
+body[data-theme="dark"] .notification-item:hover {
+    background: rgba(102, 126, 234, 0.15);
+}
+
+body[data-theme="dark"] .notification-item.unread {
+    background: rgba(102, 126, 234, 0.2);
+}
+
+body[data-theme="dark"] .notification-content p {
+    color: #f7fafc;
+}
+
+body[data-theme="dark"] .notification-time {
+    color: #a0aec0;
+}
+
+/* Profile Dropdown Dark Mode */
+body[data-theme="dark"] .profile-dropdown {
+    background: rgba(45, 55, 72, 0.98);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+body[data-theme="dark"] .profile-dropdown a {
+    color: #cbd5e0;
+}
+
+body[data-theme="dark"] .profile-dropdown a:hover {
+    background: rgba(102, 126, 234, 0.2);
+    color: #667eea;
+}
+
+/* Loading Dark Mode */
+body[data-theme="dark"] .loading {
+    background: linear-gradient(90deg, #2d3748 25%, #4a5568 50%, #2d3748 75%);
+    background-size: 200% 100%;
+}
+
+/* Section Headers Dark Mode */
+body[data-theme="dark"] .section-header h3 {
+    color: #f7fafc;
+}
+
+/* Idea Author Dark Mode */
+body[data-theme="dark"] .idea-author {
+    color: #e2e8f0;
+}
+
+/* Idea Stats Dark Mode */
+body[data-theme="dark"] .idea-stats {
+    color: #a0aec0;
+}
+
+/* Dream Analytics Dark Mode */
+body[data-theme="dark"] .dream-stat .dream-number {
+    color: #f7fafc;
+}
+
+body[data-theme="dark"] .dream-stat .dream-label {
+    color: #a0aec0;
+}
+
+/* Custom Scrollbar Dark Mode */
+body[data-theme="dark"] ::-webkit-scrollbar-track {
+    background: rgba(45, 55, 72, 0.3);
+}
+
+body[data-theme="dark"] ::-webkit-scrollbar-thumb {
+    background: linear-gradient(45deg, #667eea, #764ba2);
+}
+
+body[data-theme="dark"] ::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(45deg, #5a67d8, #6b46c1);
+}
+
+/* Theme Toggle Dark Mode */
+body[data-theme="dark"] .theme-toggle {
+    background: rgba(102, 126, 234, 0.2);
+    color: #81a9ff;
+    border-color: #667eea;
+}
+
+body[data-theme="dark"] .theme-toggle:hover {
+    background: #667eea;
+    color: white;
+}

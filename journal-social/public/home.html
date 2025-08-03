@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - JournalSocial</title>
+    <link rel="stylesheet" href="../src/css/styles.css">
+    <link rel="stylesheet" href="../src/css/darkmode.css" id="theme-style" disabled>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script defer src="../src/js/main.js"></script>
+</head>
+<body>
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="nav-left">
+                <div class="logo">
+                    <h1>📔 JournalSocial</h1>
+                </div>
+            </div>
+            <div class="nav-center">
+                <input type="text" class="search-bar" placeholder="Search journals, people, or ideas..." id="main-search">
+                <button class="search-btn">🔍</button>
+            </div>
+            <div class="nav-right">
+                <button id="toggle-theme" class="theme-toggle">🌙</button>
+                <div class="nav-icons">
+                    <a href="index.html" class="nav-link">🏠 Home</a>
+                    <a href="search.html" class="nav-link">🔍 Explore</a>
+                    <a href="ideas.html" class="nav-link">💡 Ideas</a>
+                    <a href="notifications.html" class="nav-link">🔔 <span class="badge">3</span></a>
+                    <a href="inbox.html" class="nav-link">📬 Inbox</a>
+                </div>
+                <div class="profile-menu">
+                    <img src="use:action={parameters}" alt="Profile" class="profile-avatar" onclick="toggleProfileMenu()">
+                    <div class="profile-dropdown" id="profile-dropdown">
+                        <a href="profile.html">👤 My Profile</a>
+                        <a href="#" onclick="logout()">🚪 Logout</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <div class="feed-container">
+            <div class="stories-section">
+                <h3>📚 Daily Stories</h3>
+                <div class="stories-list">
+                    <div class="story-item" onclick="viewStory(1)">
+                        <img src="profile.jpg" alt="User">
+                        <span>Dream Walker</span>
+                    </div>
+                    <div class="story-item" onclick="viewStory(2)">
+                        <img src="profile.jpg" alt="User">
+                        <span>Night Thinker</span>
+                    </div>
+                    <div class="story-item" onclick="viewStory(3)">
+                        <img src="profile.jpg" alt="User">
+                        <span>Moon Writer</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="posts-feed" id="main-feed">
+                <!-- Posts will be loaded here -->
+            </div>
+        </div>
+    </main>
+</body>
+</html>

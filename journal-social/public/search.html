@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search - JournalSocial</title>
+    <link rel="stylesheet" href="../src/css/styles.css">
+    <link rel="stylesheet" href="../src/css/darkmode.css" id="theme-style" disabled>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script defer src="../src/js/main.js"></script>
+</head>
+<body>
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="nav-left">
+                <div class="logo">
+                    <h1>📔 JournalSocial</h1>
+                </div>
+            </div>
+            <div class="nav-center">
+                <input type="text" class="search-bar" placeholder="Search journals, people, or ideas..." id="main-search">
+                <button class="search-btn">🔍</button>
+            </div>
+            <div class="nav-right">
+                <button id="toggle-theme" class="theme-toggle">🌙</button>
+                <div class="nav-icons">
+                    <a href="index.html" class="nav-link">🏠 Home</a>
+                    <a href="search.html" class="nav-link active">🔍 Explore</a>
+                    <a href="ideas.html" class="nav-link">💡 Ideas</a>
+                    <a href="notifications.html" class="nav-link">🔔</a>
+                    <a href="inbox.html" class="nav-link">📬 Inbox</a>
+                </div>
+                <div class="profile-menu">
+                    <img src="profile.jpg" alt="Profile" class="profile-avatar">
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content search-content">
+        <div class="search-filters">
+            <button class="filter-btn active" onclick="filterSearch('all')">All</button>
+            <button class="filter-btn" onclick="filterSearch('journals')">📖 Journals</button>
+            <button class="filter-btn" onclick="filterSearch('people')">👥 People</button>
+            <button class="filter-btn" onclick="filterSearch('topics')">🏷️ Topics</button>
+            <button class="filter-btn" onclick="filterSearch('dreams')">🌙 Dreams</button>
+        </div>
+
+        <div class="search-results">
+            <div id="trending-section" class="trending-today">
+                <h3>🔥 Trending Today</h3>
+                <div class="trending-grid">
+                    <div class="trending-item">
+                        <img src="profile.jpg" alt="Trending">
+                        <div class="trending-info">
+                            <h4>#LucidDreaming</h4>
+                            <p>2.3K journals today</p>
+                        </div>
+                    </div>
+                    <div class="trending-item">
+                        <img src="profile.jpg" alt="Trending">
+                        <div class="trending-info">
+                            <h4>Dream Interpretation</h4>
+                            <p>1.8K discussions</p>
+                        </div>
+                    </div>
+                    <div class="trending-item">
+                        <img src="profile.jpg" alt="Trending">
+                        <div class="trending-info">
+                            <h4>Mindfulness Journey</h4>
+                            <p>967 new entries</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="search-results-container" class="results-container">
+                <div class="results-header">
+                    <h3>🔍 Discover New Stories</h3>
+                    <div class="sort-options">
+                        <select id="sort-select">
+                            <option value="recent">Most Recent</option>
+                            <option value="popular">Most Popular</option>
+                            <option value="relevant">Most Relevant</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="search-grid" id="search-grid">
+                    <!-- Search results will be loaded here -->
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

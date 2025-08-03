@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ideas - JournalSocial</title>
+    <link rel="stylesheet" href="../src/css/styles.css">
+    <link rel="stylesheet" href="../src/css/darkmode.css" id="theme-style" disabled>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script defer src="../src/js/main.js"></script>
+</head>
+<body>
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="nav-left">
+                <div class="logo">
+                    <h1>📔 JournalSocial</h1>
+                </div>
+            </div>
+            <div class="nav-center">
+                <input type="text" class="search-bar" placeholder="Search for inspiration..." id="main-search">
+                <button class="search-btn">🔍</button>
+            </div>
+            <div class="nav-right">
+                <button id="toggle-theme" class="theme-toggle">🌙</button>
+                <div class="nav-icons">
+                    <a href="index.html" class="nav-link">🏠 Home</a>
+                    <a href="search.html" class="nav-link">🔍 Explore</a>
+                    <a href="ideas.html" class="nav-link active">💡 Ideas</a>
+                    <a href="notifications.html" class="nav-link">🔔</a>
+                    <a href="inbox.html" class="nav-link">📬 Inbox</a>
+                </div>
+                <div class="profile-menu">
+                    <img src="profile.jpg" alt="Profile" class="profile-avatar">
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content ideas-content">
+        <div class="ideas-hero">
+            <h2>💡 Spark Your Creativity</h2>
+            <p>Get inspired with AI-powered prompts and community ideas</p>
+        </div>
+
+        <div class="ideas-grid">
+            <section class="ai-ideas-section">
+                <div class="section-header">
+                    <h3>🤖 AI-Generated Ideas</h3>
+                    <button class="refresh-btn" onclick="generateAIIdea()">🔄 Refresh</button>
+                </div>
+                <div class="ai-ideas-container">
+                    <div class="idea-card featured" id="ai-idea-card">
+                        <h4>Today's AI Inspiration</h4>
+                        <p id="ai-generated-idea">Write about a world where dreams are shared experiences...</p>
+                        <div class="idea-actions">
+                            <button class="use-idea-btn" onclick="useIdea('ai')">✍️ Use This Idea</button>
+                            <button class="save-idea-btn" onclick="saveIdea('ai')">💾 Save</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="ai-categories">
+                    <h4>Choose Your Theme:</h4>
+                    <div class="category-buttons">
+                        <button class="category-btn" onclick="generateThemeIdea('dreams')">🌙 Dreams</button>
+                        <button class="category-btn" onclick="generateThemeIdea('relationships')">💝 Relationships</button>
+                        <button class="category-btn" onclick="generateThemeIdea('travel')">✈️ Travel</button>
+                        <button class="category-btn" onclick="generateThemeIdea('creativity')">🎨 Creativity</button>
+                        <button class="category-btn" onclick="generateThemeIdea('mindfulness')">🧘 Mindfulness</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="community-ideas">
+                <div class="section-header">
+                    <h3>🌟 Community Prompts</h3>
+                    <button class="contribute-btn" onclick="showContributeModal()">+ Contribute</button>
+                </div>
+                <div class="community-ideas-grid">
+                    <div class="idea-card">
+                        <div class="idea-author">
+                            <img src="profile.jpg" alt="Dream Walker">
+                            <span>Dream Walker</span>
+                        </div>
+                        <p>"Describe the most vivid color you've ever seen in a dream"</p>
+                        <div class="idea-stats">
+                            <span>❤️ 234</span>
+                            <span>💬 45</span>
+                            <span>📝 89 used</span>
+                        </div>
+                    </div>
+                    <div class="idea-card">
+                        <div class="idea-author">
+                            <img src="profile.jpg" alt="Night Thinker">
+                            <span>Night Thinker</span>
+                        </div>
+                        <p>"Write a letter to your past self about a lesson you learned"</p>
+                        <div class="idea-stats">
+                            <span>❤️ 156</span>
+                            <span>💬 23</span>
+                            <span>📝 67 used</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="daily-challenges">
+                <div class="section-header">
+                    <h3>🎯 Daily Challenges</h3>
+                </div>
+                <div class="challenge-card">
+                    <h4>Today's Challenge: Gratitude Flow</h4>
+                    <p>Write about three things you're grateful for today and how they make you feel</p>
+                    <div class="challenge-progress">
+                        <span>847 participants today</span>
+                        <button class="join-challenge-btn">Join Challenge</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="inspiration-quotes">
+                <div class="section-header">
+                    <h3>✨ Daily Inspiration</h3>
+                </div>
+                <div class="quote-card">
+                    <blockquote>"The future belongs to those who believe in the beauty of their dreams."</blockquote>
+                    <cite>- Eleanor Roosevelt</cite>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Contribute Modal -->
+    <div id="contribute-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeContributeModal()">&times;</span>
+            <h3>💡 Share Your Idea</h3>
+            <textarea id="idea-input" placeholder="Share an inspiring journal prompt with the community..."></textarea>
+            <div class="modal-actions">
+                <button class="submit-btn" onclick="submitIdea()">Submit Idea</button>
+                <button class="cancel-btn" onclick="closeContributeModal()">Cancel</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

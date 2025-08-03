@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inbox - JournalSocial</title>
+    <link rel="stylesheet" href="../src/css/styles.css">
+    <link rel="stylesheet" href="../src/css/darkmode.css" id="theme-style" disabled>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script defer src="../src/js/main.js"></script>
+</head>
+<body>
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="nav-left">
+                <div class="logo">
+                    <h1>📔 JournalSocial</h1>
+                </div>
+            </div>
+            <div class="nav-center">
+                <input type="text" class="search-bar" placeholder="Search conversations..." id="main-search">
+                <button class="search-btn">🔍</button>
+            </div>
+            <div class="nav-right">
+                <button id="toggle-theme" class="theme-toggle">🌙</button>
+                <div class="nav-icons">
+                    <a href="index.html" class="nav-link">🏠 Home</a>
+                    <a href="search.html" class="nav-link">🔍 Explore</a>
+                    <a href="ideas.html" class="nav-link">💡 Ideas</a>
+                    <a href="notifications.html" class="nav-link">🔔</a>
+                    <a href="inbox.html" class="nav-link active">📬 Inbox</a>
+                </div>
+                <div class="profile-menu">
+                    <img src="profile.jpg" alt="Profile" class="profile-avatar">
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content inbox-content">
+        <div class="inbox-layout">
+            <aside class="conversations-sidebar">
+                <div class="conversation-header">
+                    <h3>📬 Messages</h3>
+                    <button class="new-message-btn">✏️ New</button>
+                </div>
+                <div class="conversations-list" id="conversations-list">
+                    <div class="conversation-item active">
+                        <img src="profile.jpg" alt="Dream Walker">
+                        <div class="conversation-info">
+                            <h4>Dream Walker</h4>
+                            <p>That's an amazing lucid dream experience!</p>
+                            <span class="timestamp">2h ago</span>
+                        </div>
+                        <div class="unread-badge">2</div>
+                    </div>
+                    <div class="conversation-item">
+                        <img src="profile.jpg" alt="Night Thinker">
+                        <div class="conversation-info">
+                            <h4>Night Thinker</h4>
+                            <p>Would love to collaborate on a dream journal...</p>
+                            <span class="timestamp">1d ago</span>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <div class="message-area">
+                <div class="message-header">
+                    <img src="profile.jpg" alt="Current Chat">
+                    <div class="chat-info">
+                        <h4>Dream Walker</h4>
+                        <span class="status">🟢 Online</span>
+                    </div>
+                </div>
+                <div class="messages-container" id="messages-container">
+                    <div class="message received">
+                        <img src="profile.jpg" alt="Dream Walker">
+                        <div class="message-content">
+                            <p>Hey! I saw your journal about lucid dreaming. That's so cool!</p>
+                            <span class="message-time">2:30 PM</span>
+                        </div>
+                    </div>
+                    <div class="message sent">
+                        <div class="message-content">
+                            <p>Thanks! It was my first successful lucid dream. Any tips for a beginner?</p>
+                            <span class="message-time">2:32 PM</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="message-input-area">
+                    <input type="text" placeholder="Type a message..." id="message-input">
+                    <button class="send-btn" onclick="sendMessage()">➤</button>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

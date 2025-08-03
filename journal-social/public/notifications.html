@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notifications - JournalSocial</title>
+    <link rel="stylesheet" href="../src/css/styles.css">
+    <link rel="stylesheet" href="../src/css/darkmode.css" id="theme-style" disabled>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script defer src="../src/js/main.js"></script>
+</head>
+<body>
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="nav-left">
+                <div class="logo">
+                    <h1>📔 JournalSocial</h1>
+                </div>
+            </div>
+            <div class="nav-center">
+                <input type="text" class="search-bar" placeholder="Search notifications..." id="main-search">
+                <button class="search-btn">🔍</button>
+            </div>
+            <div class="nav-right">
+                <button id="toggle-theme" class="theme-toggle">🌙</button>
+                <div class="nav-icons">
+                    <a href="index.html" class="nav-link">🏠 Home</a>
+                    <a href="search.html" class="nav-link">🔍 Explore</a>
+                    <a href="ideas.html" class="nav-link">💡 Ideas</a>
+                    <a href="notifications.html" class="nav-link active">🔔 Notifications</a>
+                    <a href="inbox.html" class="nav-link">📬 Inbox</a>
+                </div>
+                <div class="profile-menu">
+                    <img src="profile.jpg" alt="Profile" class="profile-avatar">
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content notifications-content">
+        <div class="notifications-header">
+            <h2>🔔 Notifications</h2>
+            <div class="notification-actions">
+                <button class="mark-all-read">✓ Mark all as read</button>
+                <button class="settings-btn">⚙️ Settings</button>
+            </div>
+        </div>
+
+        <div class="notification-filters">
+            <button class="filter-btn active" onclick="filterNotifications('all')">All</button>
+            <button class="filter-btn" onclick="filterNotifications('likes')">❤️ Likes</button>
+            <button class="filter-btn" onclick="filterNotifications('comments')">💬 Comments</button>
+            <button class="filter-btn" onclick="filterNotifications('follows')">👥 Follows</button>
+            <button class="filter-btn" onclick="filterNotifications('mentions')">@️ Mentions</button>
+        </div>
+
+        <div class="notifications-list" id="notifications-list">
+            <div class="notification-item unread">
+                <img src="profile.jpg" alt="Dream Walker">
+                <div class="notification-content">
+                    <p><strong>Dream Walker</strong> liked your journal "My First Lucid Dream"</p>
+                    <span class="notification-time">5 minutes ago</span>
+                </div>
+                <div class="notification-action">
+                    <button class="view-btn">View</button>
+                </div>
+            </div>
+
+            <div class="notification-item unread">
+                <img src="profile.jpg" alt="Night Thinker">
+                <div class="notification-content">
+                    <p><strong>Night Thinker</strong> commented on your journal</p>
+                    <span class="notification-time">12 minutes ago</span>
+                </div>
+                <div class="notification-action">
+                    <button class="view-btn">View</button>
+                </div>
+            </div>
+
+            <div class="notification-item">
+                <img src="profile.jpg" alt="Moon Writer">
+                <div class="notification-content">
+                    <p><strong>Moon Writer</strong> started following you</p>
+                    <span class="notification-time">1 hour ago</span>
+                </div>
+                <div class="notification-action">
+                    <button class="follow-back-btn">Follow Back</button>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

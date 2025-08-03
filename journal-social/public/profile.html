@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile - JournalSocial</title>
+    <link rel="stylesheet" href="../src/css/styles.css">
+    <link rel="stylesheet" href="../src/css/darkmode.css" id="theme-style" disabled>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script defer src="../src/js/main.js"></script>
+</head>
+<body>
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="nav-left">
+                <div class="logo">
+                    <h1>📔 JournalSocial</h1>
+                </div>
+            </div>
+            <div class="nav-center">
+                <input type="text" class="search-bar" placeholder="Search journals, people, or ideas..." id="main-search">
+                <button class="search-btn">🔍</button>
+            </div>
+            <div class="nav-right">
+                <button id="toggle-theme" class="theme-toggle">🌙</button>
+                <div class="nav-icons">
+                    <a href="index.html" class="nav-link">🏠 Home</a>
+                    <a href="search.html" class="nav-link">🔍 Explore</a>
+                    <a href="ideas.html" class="nav-link">💡 Ideas</a>
+                    <a href="notifications.html" class="nav-link">🔔</a>
+                    <a href="inbox.html" class="nav-link">📬 Inbox</a>
+                </div>
+                <div class="profile-menu">
+                    <img src="profile.jpg" alt="Profile" class="profile-avatar" onclick="toggleProfileMenu()">
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content profile-content">
+        <div class="profile-header">
+            <div class="profile-cover"></div>
+            <div class="profile-info">
+                <div class="profile-avatar-large">
+                    <img src="profile.jpg" alt="Profile Avatar" id="profile-avatar">
+                    <button class="edit-avatar">📷</button>
+                </div>
+                <div class="profile-details">
+                    <h2 id="profile-name">Dream Walker</h2>
+                    <p id="profile-bio">Exploring the depths of consciousness through journaling and lucid dreaming. Sharing my journey one dream at a time.</p>
+                    <div class="profile-stats">
+                        <div class="stat">
+                            <span class="stat-number">142</span>
+                            <span class="stat-label">Journals</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">1.2K</span>
+                            <span class="stat-label">Followers</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">89</span>
+                            <span class="stat-label">Following</span>
+                        </div>
+                    </div>
+                    <div class="profile-actions">
+                        <button class="edit-profile-btn">✏️ Edit Profile</button>
+                        <button class="share-profile-btn">📤 Share</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="profile-tabs">
+            <button class="tab-btn active" onclick="switchTab('journals')">📖 My Journals</button>
+            <button class="tab-btn" onclick="switchTab('saved')">💾 Saved</button>
+            <button class="tab-btn" onclick="switchTab('liked')">❤️ Liked</button>
+            <button class="tab-btn" onclick="switchTab('dreams')">🌙 Dreams</button>
+        </div>
+
+        <div class="profile-content-area">
+            <div id="journals-tab" class="tab-content active">
+                <div class="journals-grid" id="user-journals">
+                    <!-- User journals will be loaded here -->
+                </div>
+            </div>
+            <div id="saved-tab" class="tab-content">
+                <div class="saved-items">
+                    <p>Your saved journals will appear here</p>
+                </div>
+            </div>
+            <div id="liked-tab" class="tab-content">
+                <div class="liked-items">
+                    <p>Journals you've liked will appear here</p>
+                </div>
+            </div>
+            <div id="dreams-tab" class="tab-content">
+                <div class="dream-analytics">
+                    <h3>🌙 Dream Analytics</h3>
+                    <div class="dream-stats">
+                        <div class="dream-stat">
+                            <span class="dream-number">23</span>
+                            <span class="dream-label">Lucid Dreams</span>
+                        </div>
+                        <div class="dream-stat">
+                            <span class="dream-number">156</span>
+                            <span class="dream-label">Total Dreams</span>
+                        </div>
+                        <div class="dream-stat">
+                            <span class="dream-number">7.2</span>
+                            <span class="dream-label">Avg Hours Sleep</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
